@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · UniReg</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>UniReg</a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="login.html" aria-current="page">Sign in</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="auth-layout">
+      <div class="panel auth-form account-panels">
+        <section id="create-account" class="account-extra">
+          <a class="back" href="#sign-in">Back to sign in</a>
+          <h1>Create account</h1>
+          <p class="intro">Create a student demo account in this browser.</p>
+          <form id="register-form" method="post" class="form-grid">
+            <label>Full name <input name="name" autocomplete="name" required></label>
+            <label>Username <input name="username" autocomplete="username" required></label>
+            <label class="span">Email <input name="email" type="email" autocomplete="email" required></label>
+            <label class="span">Password <input name="password" type="password" autocomplete="new-password" minlength="4" required></label>
+            <button class="span" type="submit">Create account</button>
+          </form>
+        </section>
+        <section id="reset-password" class="account-extra">
+          <a class="back" href="#sign-in">Back to sign in</a>
+          <h1>Reset password</h1>
+          <p class="intro">Update the password for a demo account saved in this browser.</p>
+          <form id="reset-form" method="post" class="form-stack">
+            <label>Account email <input name="email" type="email" autocomplete="email" required></label>
+            <label>New password <input name="password" type="password" autocomplete="new-password" minlength="4" required></label>
+            <button type="submit">Update password</button>
+          </form>
+        </section>
+        <section id="sign-in" class="sign-in">
+          <h1>Sign in</h1>
+          <p class="intro">Access your UniReg demo account.</p>
+          <a id="continue" class="button outline continue-link" href="courses.html" hidden>Continue with saved account</a>
+          <form id="login-form" method="post" class="form-stack">
+            <label>Account type <select name="role"><option value="student">Student</option><option value="admin">Administrator</option></select></label>
+            <label>Username <input name="username" autocomplete="username" required></label>
+            <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+            <button type="submit">Sign in</button>
+          </form>
+          <div class="auth-links"><a href="#reset-password">Forgot password?</a><a href="#create-account">Create account</a></div>
+          <div class="demo-area">
+            <p>Try a demo account</p>
+            <div class="actions">
+              <button type="submit" form="login-form" formnovalidate name="demo" value="student" class="outline small">Student demo</button>
+              <button type="submit" form="login-form" formnovalidate name="demo" value="admin" class="outline small">Admin demo</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <aside class="auth-art">
+        <p class="term"><span></span> Fall 2026 registration</p>
+        <p class="auth-title">Your courses,<br><em>one place.</em></p>
+        <div class="auth-sample"><span class="feature-icon calendar-icon" aria-hidden="true"></span><div><strong>Weekly schedule</strong><small>Course times and rooms, day by day</small></div></div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>UniReg</span><span>Student course registration demo</span></div></footer>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
